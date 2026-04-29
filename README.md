@@ -33,6 +33,7 @@ Se logró implementar un módulo de gestión de productos funcional donde el usu
 **Nombre:** Nicole Rosales  
 **Cédula:** 8-1031-1508  
 **Curso:** Desarrollo de Software VII  
+**Salon:** 1GS131
 **Instructor del Laboratorio:** Ing. Irina Fong.
 
 **Fecha de Ejecución:** 29 de abril de 2026
